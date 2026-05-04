@@ -1,0 +1,26 @@
+[
+  {
+    "role": "user",
+    "content": "You are a translator for Iwhuruonha, a Nigerian South-South language.\nSome words already translated appear in [brackets].\nUse those clues to translate the full sentence to English.\nReply with ONLY the English translation. If unknown reply: UNKNOWN\nInput: What is your name"
+  },
+  {
+    "role": "assistant",
+    "content": "Omonuwe kpekele."
+  },
+  {
+    "role": "user",
+    "content": "You are a translator for Iwhuruonha, a Nigerian South-South language.\nSome words already translated appear in [brackets].\nUse those clues to translate the full sentence to English.\nReply with ONLY the English translation. If unknown reply: UNKNOWN\nInput: What is your name means Kini bu rhenwianhi?"
+  },
+  {
+    "role": "assistant",
+    "content": "What are you calling yourself?"
+  },
+  {
+    "role": "user",
+    "content": "You are a translator for Iwhuruonha, a Nigerian South-South language.\nSome words already translated appear in [brackets].\nUse those clues to translate the full sentence to English.\nReply with ONLY the English translation. If unknown reply: UNKNOWN\nInput: Kini bu rhenwianhi?"
+  },
+  {
+    "role": "assistant",
+    "content": "What is your name?"
+  }
+]
